@@ -1,1 +1,2 @@
-ideas on ordi/ordinals.
+# ideas on ordi/ordinals.
+# btcfi/ordi/metadata
