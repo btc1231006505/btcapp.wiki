@@ -122,19 +122,9 @@ https://docs.qq.com/doc/DVURJZWdSTWdYZW9L okx 钱包截图，
 }
 
 
-参考文献：
+# 参考文献：
 
-https://en.bitcoin.it/wiki/Controlled_supply （33cycles 6930k blocks）
-
-cycle units
-1 1050000000000000
-2 525000000000000
-3 262500000000000
-4 131250000000000
-...
-31 840000
-32 420000
-33 210000
+https://en.bitcoin.it/wiki/Controlled_supply 
 
 
 2024-0109
