@@ -74,8 +74,9 @@ BTC 内部常用参数. )
 # 部署小改进
 
 一次 deploy 铭文，
-可以多个 tick,安全性
-也没 区别，可以简化步骤.
+可以多个 tick,
+安全性也没区别，
+可以简化步骤.
 
 
 # mint 
@@ -84,8 +85,12 @@ BTC 内部常用参数. )
 操作： 发送 json，就可以mint
 类似 brc20 mint，就是 amt 要注意一下. 
 
+
 (比如 okx 钱包， 选择 brc20 的
-右边 text 选项，然后填入 json 文本.)
+右边 text 选项，然后填入 json 文本.
+可以参考：
+https://docs.qq.com/doc/DVURJZWdSTWdYZW9L okx 钱包截图，
+)
 
 如果希望挖 naka：
 {"p":"fromto-algo",
@@ -117,6 +122,21 @@ BTC 内部常用参数. )
 }
 
 
+参考文献：
+
+https://en.bitcoin.it/wiki/Controlled_supply （33cycles 6930k blocks）
+
+cycle units
+1 1050000000000000
+2 525000000000000
+3 262500000000000
+4 131250000000000
+...
+31 840000
+32 420000
+33 210000
+
 
 2024-0109
+
 
