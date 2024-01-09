@@ -78,9 +78,14 @@ BTC 内部常用参数. )
 也没 区别，可以简化步骤.
 
 
-# mint 操作： 发送 json，就可以mint
+# mint 
 
-类似 brc20 mint，就是 amt 要注意一下.
+
+操作： 发送 json，就可以mint
+类似 brc20 mint，就是 amt 要注意一下. 
+
+(比如 okx 钱包， 选择 brc20 的
+右边 text 选项，然后填入 json 文本.)
 
 如果希望挖 naka：
 {"p":"fromto-algo",
